@@ -1,0 +1,21 @@
+server:
+  port: 8003
+
+spring:
+  application:
+    name: mine-safety-inspection
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+  main:
+    allow-circular-references: true
+
+scheduling:
+  enabled: true
+
+mine:
+  safety:
+    inspection:
+      task-timeout-minutes: 30
+      high-risk-consecutive-threshold: 2
+      frequency-increase-factor: 2
